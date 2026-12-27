@@ -1,0 +1,762 @@
+{
+  "name": "Create • Guns • Skies",
+  "id": "create-guns-skies",
+  "version": "1.0.0",
+  "summary": "Minecraft 1.20.1 Forge: Create и десяток аддонов, реалистичное оружие TaCZ, самолёты Immersive Aircraft и Civilian Aviation, дирижабли и летающие механизмы на Valkyrien Skies + Clockwork, шейдеры и QoL.",
+  "minecraft": "1.20.1",
+  "forge": "47.4.20",
+  "tlauncher": {
+    "version": "2.9391",
+    "profile": "Forge 1.20.1",
+    "url": "https://tlauncher.org/"
+  },
+  "shader": {
+    "slug": "complementary-reimagined",
+    "title": "Complementary Shaders - Reimagined",
+    "version": "r5.5.1",
+    "date": "2025-04-29",
+    "filename": "ComplementaryReimagined_r5.5.1.zip",
+    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/sAAjYvFB/ComplementaryReimagined_r5.5.1.zip",
+    "size": 456328,
+    "sha1": "c9f1724fbe77e1d36afab9612b4aaac693bc84e4",
+    "sha512": "e3168c3e8b9a59e70dbc7dd27931d8b245e5b16b093c87f1dccd01edc3a8be0fb14153fe8175e822ea6463ac0d715de377d186455580915c6f9d98c02b39194f",
+    "license": "LicenseRef-Custom (Complementary License)",
+    "page": "https://modrinth.com/shader/complementary-reimagined",
+    "source": "https://github.com/ComplementaryDevelopment/ComplementaryReimagined"
+  },
+  "client_only_slugs": [
+    "e4mc",
+    "embeddium",
+    "entityculling",
+    "iris-flw-compat",
+    "jade",
+    "jei",
+    "mezzconfig",
+    "oculus",
+    "sound-physics-remastered"
+  ],
+  "mods": [
+    {
+      "slug": "architectury-api",
+      "title": "Architectury API",
+      "version": "9.2.14+forge",
+      "date": "2024-02-26",
+      "filename": "architectury-9.2.14-forge.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+      "size": 580602,
+      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+      "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
+      "license": "LGPL-3.0-only",
+      "page": "https://modrinth.com/mod/architectury-api",
+      "source": "https://github.com/architectury/architectury",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "balm",
+      "title": "Balm",
+      "version": "7.3.44+forge-1.20.1",
+      "date": "2026-09-25",
+      "filename": "balm-forge-1.20.1-7.3.44.jar",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar",
+      "size": 561741,
+      "sha1": "dae7e647fc54609e66e4f910931be65776352b72",
+      "sha512": "bdabc656c7f60d6476a7d8c3d1f7a3d174854c9c4a466a9ff9b220737b717bc8069229471f7cf7eac574ba15e1263b76da8fef2ed1a5273d53e1c9cbf041ad9b",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/balm",
+      "source": "https://github.com/TwelveIterations/Balm",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of waystones"
+    },
+    {
+      "slug": "civilian-aviation",
+      "title": "Civilian Aviation - Immersive Aircraft",
+      "version": "1.0.3",
+      "date": "2026-10-26",
+      "filename": "civilian_aviation-1.0.3-1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/j79fE2us/versions/KtkCrhfV/civilian_aviation-1.0.3-1.20.1-forge.jar",
+      "size": 31443609,
+      "sha1": "4ed8c8b68570a75b538e26d5fb9fe07e8943bca2",
+      "sha512": "f421034e785cc47bb93198669e5bd7e29752255aa48a14b83e14108e7c5c3aa9ef459dd7bf74ed55333ee0b6f24a180cfb9462c910208bf7b4f5d82c2354af9f",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/civilian-aviation",
+      "source": null,
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "clumps",
+      "title": "Clumps",
+      "version": "12.0.0.4",
+      "date": "2024-04-21",
+      "filename": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "size": 20300,
+      "sha1": "8809c7aa6c71389e9c59abfe5def52c1cb8d4f1c",
+      "sha512": "ffd8ff2438e9f9d260d3926ccdd0cccc4772c6f99f29715690aed4f6e97a76035f3aeaa78168e2a458bc4cccf521e97ebdb6e0b61c819facb04af9ebb3638383",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/clumps",
+      "source": "https://github.com/jaredlll08/Clumps",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "copycats",
+      "title": "Create: Copycats+",
+      "version": "3.0.10+mc.1.20.1-forge",
+      "date": "2026-09-06",
+      "filename": "copycats-3.0.10+mc.1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/LlMxIysb/copycats-3.0.10%2Bmc.1.20.1-forge.jar",
+      "size": 2003713,
+      "sha1": "939d4ca4ac42b93c05a5fb92e629fb8cff060dc9",
+      "sha512": "b92d506eb21b46e1ad00b53e329e7870b4b5c0b3cbff9a75b560de71c0d950912500384b2ea396f6b0a3a69388a7cd1beaff711cf7501c4cc5512673339d46ff",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/copycats",
+      "source": "https://github.com/copycats-plus/copycats",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "corpse",
+      "title": "Corpse",
+      "version": "forge-1.20.1-1.0.23",
+      "date": "2025-09-21",
+      "filename": "corpse-forge-1.20.1-1.0.23.jar",
+      "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar",
+      "size": 245643,
+      "sha1": "78a776f057588a84a86c57dbe376b9b26f69f2c4",
+      "sha512": "c9ddf7d243aac2cbf88fc2fd7e71ce4470354765d602dadf0fa68105a0561cb14b482c60d9e04084845bcf2237442d913888dcfb45b392bc700b0f3470517c96",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/corpse",
+      "source": "https://github.com/henkelmax/corpse",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create",
+      "title": "Create",
+      "version": "mc1.20.1-6.0.8",
+      "date": "2025-11-02",
+      "filename": "create-1.20.1-6.0.8.jar",
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar",
+      "size": 19170905,
+      "sha1": "b13d912b9247a38d66d11598c121442585a1c1e9",
+      "sha512": "5b51f5d31437d9bfbf221b67459abd87260d284874e1e23b7ed1d522b23a48059a3b1d2c1c541428da35dc6be15561b4f3c7f36aac6df3a0e8db6a278f6b0316",
+      "license": "LicenseRef-Create-Mod-License",
+      "page": "https://modrinth.com/mod/create",
+      "source": "https://github.com/Creators-of-Create/Create",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-big-cannons",
+      "title": "Create Big Cannons",
+      "version": "5.11.4",
+      "date": "2026-05-31",
+      "filename": "createbigcannons-5.11.4-mc.1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/ZRgu5o3x/createbigcannons-5.11.4-mc.1.20.1-forge.jar",
+      "size": 4058306,
+      "sha1": "d9be0ace572fe54be904da1bb0b0cc8711db3b70",
+      "sha512": "11b919dcce377dfce563c9250e287e870ac22b622ac9b4a4839bcc2ea8b894956d42632ef5f9d2701534aa3eba6f896761e26ada0e6bbd2042353507164b7dd0",
+      "license": "LicenseRef-Create-Big-Cannons-License",
+      "page": "https://modrinth.com/mod/create-big-cannons",
+      "source": "https://github.com/Cannoneers-of-Create/CreateBigCannons",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-clockwork",
+      "title": "Clockwork",
+      "version": "1.20.1-forge-0.5.7.2",
+      "date": "2026-11-28",
+      "filename": "clockwork-0.5.7.2.jar",
+      "url": "https://cdn.modrinth.com/data/84USeAvk/versions/59xsEihl/clockwork-0.5.7.2.jar",
+      "size": 11263154,
+      "sha1": "533df827277276d6c6172643722a4fc955ecbd78",
+      "sha512": "0a62b74f0db94b0c45ff2baa52d30074d1b0d8df2cb308efc110d2b50aa00bebe7c4b7bf17eabec6759f68afd5aa1fba1c92f1f43f0b3a30db3fd08c5cb0e8b4",
+      "license": "Apache-2.0",
+      "page": "https://modrinth.com/mod/create-clockwork",
+      "source": "https://github.com/ValkyrienSkies/Clockwork",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-connected",
+      "title": "Create: Connected",
+      "version": "1.2.4-mc1.20.1",
+      "date": "2026-11-28",
+      "filename": "create_connected-1.2.4-mc1.20.1-all.jar",
+      "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/WVKJEmNH/create_connected-1.2.4-mc1.20.1-all.jar",
+      "size": 6791080,
+      "sha1": "d3146ba73db1f28517e0f4eaf6cc277662322336",
+      "sha512": "81ff2aec14b0d1d988789e259504c378049efaf8ed1b68d2e5eb8cbd6c89456de6ada5a56fc25a363689b13c7d6ea72f976167b201b3288aabedef2e97e39a95",
+      "license": "AGPL-3.0-or-later",
+      "page": "https://modrinth.com/mod/create-connected",
+      "source": "https://github.com/hlysine/create_connected",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-diesel-generators",
+      "title": "Create: Diesel Generators",
+      "version": "1.20.1-1.3.12",
+      "date": "2026-04-15",
+      "filename": "createdieselgenerators-1.20.1-1.3.12.jar",
+      "url": "https://cdn.modrinth.com/data/ZM3tt6p1/versions/DTQVvA5H/createdieselgenerators-1.20.1-1.3.12.jar",
+      "size": 3128610,
+      "sha1": "416ea3d5c1190246369bbcfa32e5e86597402264",
+      "sha512": "fc9aebaa5b654078be4736e1c35cc34edda0986db75fc3ce1391a86a499df6dcb3958d9854d402f5479eeb38d0f9388223b0359a34d594589e75ed3a58dd45a1",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/create-diesel-generators",
+      "source": "https://github.com/george8188625/Create-Diesel-Generators",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-dragons-plus",
+      "title": "Create: Dragons Plus",
+      "version": "1.11.9",
+      "date": "2026-09-21",
+      "filename": "CreateDragonsPlus-1.11.9.jar",
+      "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/eMalpJtP/CreateDragonsPlus-1.11.9.jar",
+      "size": 988334,
+      "sha1": "cb249347ad15914619a81371b4cfa35f74f575ed",
+      "sha512": "6c9fe7b2cd0a3431cfb1b5c717fa2b03153c750f53e4cc394a2290447bc52848891627b0131f6e6dbc947e6f0c618e416d34942f9dd963a025f9ad18c015716a",
+      "license": "LGPL-3.0-or-later",
+      "page": "https://modrinth.com/mod/create-dragons-plus",
+      "source": "https://github.com/DragonsPlusMinecraft/CreateDragonsPlus",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of create-enchantment-industry"
+    },
+    {
+      "slug": "create-encased",
+      "title": "Create Encased",
+      "version": "1.8-ht2",
+      "date": "2026-01-14",
+      "filename": "Create Encased-1.20.1-1.8-ht2.jar",
+      "url": "https://cdn.modrinth.com/data/hSSqdyU1/versions/2OhwBKIK/Create%20Encased-1.20.1-1.8-ht2.jar",
+      "size": 2482520,
+      "sha1": "e6cd066b30fa67e93fc5a993d1615f7b4106aac4",
+      "sha512": "e6d795060dbacfa18f103a27387d8dda4d8bb09b548063b2d6960078298979ec0b09ce8bb369fbaf47e7fb076cfa977d1e9a13f883aa66ab417c33705b3d1124",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/create-encased",
+      "source": "https://github.com/iglee42/CreateCasing",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-enchantment-industry",
+      "title": "Create: Enchantment Industry",
+      "version": "2.5.4c",
+      "date": "2026-12-24",
+      "filename": "create-enchantment-industry-2.5.4c.jar",
+      "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/pWJRbJwG/create-enchantment-industry-2.5.4c.jar",
+      "size": 1653202,
+      "sha1": "3663494edf874184e895a438e400c7372f7734b8",
+      "sha512": "544d027975e7dee6ec6c248c1c98ca320aee9bd66dc42d25c234bc7d50110e65765f2ae34ffa506a2bdfb09c3a47f2a0810981dc4e1744b827b48e0d14dbfc47",
+      "license": "LGPL-3.0-or-later",
+      "page": "https://modrinth.com/mod/create-enchantment-industry",
+      "source": "https://github.com/DragonsPlusMinecraft/CreateEnchantmentIndustry",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-new-age",
+      "title": "Create: New Age",
+      "version": "1.2.0+mc1.20.1",
+      "date": "2026-06-08",
+      "filename": "create-new-age-1.2.0+forge-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/7vnwbouk/create-new-age-1.2.0%2Bforge-mc1.20.1.jar",
+      "size": 1206077,
+      "sha1": "d84322b22219888a55ad0520150ad3ef784d208a",
+      "sha512": "2a24913624febc797275654dd31a6ef0aeb63da71d243b5ab9c58b7fc8e51455f24645bed87ec430bd166c69e23df044dcfcf5fc2bde1d8b7c1c3206724a7a07",
+      "license": "BSD-3-Clause",
+      "page": "https://modrinth.com/mod/create-new-age",
+      "source": "https://gitlab.com/antarcticgardens/create-new-age",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "create-steam-n-rails",
+      "title": "Create: Steam 'n' Rails",
+      "version": "1.7.4+forge-mc1.20.1",
+      "date": "2026-12-06",
+      "filename": "Steam_Rails-1.7.4+forge-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ZzjhlDgM/versions/sWuWpSM1/Steam_Rails-1.7.4%2Bforge-mc1.20.1.jar",
+      "size": 17058058,
+      "sha1": "7852606824f98e35c4d2466aac09c8b7a13a4947",
+      "sha512": "ac3e619a2fb8d0a70a9b6efa48cee6212c642afbfa3271ad577a2f46427d109fda3025f4f2b6be818481706ee4e1076dcbcc8fe7e5083e06a58f18ee529de334",
+      "license": "LGPL-3.0-only",
+      "page": "https://modrinth.com/mod/create-steam-n-rails",
+      "source": "https://github.com/Layers-of-Railways/Railway",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "createaddition",
+      "title": "Create Crafts & Additions",
+      "version": "forge-1.20.1-1.3.3",
+      "date": "2025-11-10",
+      "filename": "createaddition-1.20.1-1.3.3.jar",
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/9LgyB6Yb/createaddition-1.20.1-1.3.3.jar",
+      "size": 1577313,
+      "sha1": "c7d464c451fdc2979bc29a67d7eec2a30858af12",
+      "sha512": "a34f5c3b0226069d2882a3e23ba0e364a78bc5d26983b0cecea8d998718f454d3238ab7c5b4b3ef1749b6f2b26a4e427839c7c32468558fa7a8edb0edc727d10",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/createaddition",
+      "source": "https://github.com/mrh0/createaddition",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "e4mc",
+      "title": "e4mc",
+      "version": "6.2.3-forge",
+      "date": "2026-10-01",
+      "filename": "e4mc-forge-6.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/qANg5Jrr/versions/VYizGDdc/e4mc-forge-6.2.3.jar",
+      "size": 1300020,
+      "sha1": "64beea3eefd083e7b2b90e8c295cdd2071a40e84",
+      "sha512": "fef5b5a489a26410d51aa8ffa07b7e24b164797c91a33565603cfc16b61f68d7dae071c147c3aa3260108543a35b812f2c636e79b56e5b1339e72950a874c621",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/e4mc",
+      "source": "https://github.com/vgskye/e4mc-minecraft-architectury/",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "embeddium",
+      "title": "Embeddium",
+      "version": "0.3.31+mc1.20.1",
+      "date": "2024-08-31",
+      "filename": "embeddium-0.3.31+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "size": 1320675,
+      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+      "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+      "license": "LGPL-3.0-only",
+      "page": "https://modrinth.com/mod/embeddium",
+      "source": "https://github.com/FiniteReality/embeddium",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "entityculling",
+      "title": "Entity Culling",
+      "version": "1.12.3",
+      "date": "2026-12-08",
+      "filename": "entityculling-forge-1.12.3-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar",
+      "size": 1532642,
+      "sha1": "07642eb0a0ad168c1299bf33ca41a8f044d9f42e",
+      "sha512": "064a3b6f7bc625fe3dfe467eae4533cc7c53df4eacba53d81d945881900d906d1491875038cd1971806295d4150e0f44cfb70c7d982f3a86cb744771c0839ac3",
+      "license": "LicenseRef-tr7zw-Protective-License",
+      "page": "https://modrinth.com/mod/entityculling",
+      "source": "https://github.com/tr7zw/EntityCulling",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "eureka",
+      "title": "Eureka! Ships! for Valkyrien Skies (Forge/Fabric)",
+      "version": "1.20.1-forge-1.7.0",
+      "date": "2026-12-17",
+      "filename": "eureka-1201-1.7.0.jar",
+      "url": "https://cdn.modrinth.com/data/EO8aSHxh/versions/7wGdKm4q/eureka-1201-1.7.0.jar",
+      "size": 592308,
+      "sha1": "6e3b935c1ecfcf485787749b30eb797f2fd8d083",
+      "sha512": "d066d4f526202fd9fb66849067b4722ab5936eec0ccb9e1808ffcd6c1be1653a046d46ddb5b7f7820b90bef5db54aa5068f803dbfa21a3b8744f55c42412ac4c",
+      "license": "Apache-2.0",
+      "page": "https://modrinth.com/mod/eureka",
+      "source": "https://github.com/ValkyrienSkies/Eureka",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "ferrite-core",
+      "title": "FerriteCore",
+      "version": "6.0.1",
+      "date": "2023-10-22",
+      "filename": "ferritecore-6.0.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+      "size": 123034,
+      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+      "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/ferrite-core",
+      "source": "https://github.com/malte0811/FerriteCore",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "immersive-aircraft",
+      "title": "Immersive Aircraft",
+      "version": "1.5.0+1.20.1",
+      "date": "2026-09-12",
+      "filename": "immersive_aircraft-1.5.0+1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/aDUlOdzA/immersive_aircraft-1.5.0%2B1.20.1-forge.jar",
+      "size": 2441036,
+      "sha1": "dceb59fc5dbfa30625bfa56256480708e0c58419",
+      "sha512": "3c51cc0e056543226c6768117f88201921613df044bb344527855e368573e5f23a88bca890ea10a236f372fca8fdf5c8424d972e57d699134474b6e3f601cc13",
+      "license": "GPL-3.0-only",
+      "page": "https://modrinth.com/mod/immersive-aircraft",
+      "source": "https://github.com/Luke100000/ImmersiveAircraft",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "iris-flw-compat",
+      "title": "Iris & Oculus Flywheel Compat",
+      "version": "2.0.3",
+      "date": "2025-06-25",
+      "filename": "oculus-flywheel-compat-Forge-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/ndHYMY2K/versions/dE1A45cG/oculus-flywheel-compat-Forge-2.0.3.jar",
+      "size": 117226,
+      "sha1": "a11227479ddcddcb0eed3f9c3717c53fd5a47222",
+      "sha512": "efa8b7fbc5b37b4ec3542d1594d69970adc48fc18e6d84c956265e2a0f63428c566f0864199404863d20edcc41ac4042a40225388de959ff93f35820c6f5b878",
+      "license": "CC0-1.0",
+      "page": "https://modrinth.com/mod/iris-flw-compat",
+      "source": "https://github.com/leon-o/iris-flw-compat",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "jade",
+      "title": "Jade 🔍",
+      "version": "11.13.4+forge",
+      "date": "2026-12-17",
+      "filename": "Jade-1.20.1-Forge-11.13.4.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Fsg63VLw/Jade-1.20.1-Forge-11.13.4.jar",
+      "size": 553523,
+      "sha1": "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5",
+      "sha512": "61411362ec1d9881bcc5ce23f69752c7531a41a34c5897e4859e6e1314057c93016d10c965c43a125980ac9c777234cbe2ffe8c1d437531dbc1b485983a98567",
+      "license": "CC-BY-NC-SA-4.0",
+      "page": "https://modrinth.com/mod/jade",
+      "source": "https://github.com/Snownee/Jade",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "jei",
+      "title": "Just Enough Items (JEI)",
+      "version": "15.75.0.244",
+      "date": "2026-11-29",
+      "filename": "jei-1.20.1-forge-15.75.0.244.jar",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
+      "size": 6629966,
+      "sha1": "b937806f542099faf1b8df9b88ab425158a55183",
+      "sha512": "dcb04b804b8bda623708f7740714ddec55d5e6bc5a657f79268c2880216f4cf2911141f61d998bb78ca5d121646a9fb5c122c686f64f2a1084ed751c3bf33910",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/jei",
+      "source": "https://github.com/mezz/JustEnoughItems",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "kelvin-vs",
+      "title": "Kelvin",
+      "version": "1.20.1-0.5.2-forge",
+      "date": "2026-11-13",
+      "filename": "kelvin-1.20.1-0.5.2.jar",
+      "url": "https://cdn.modrinth.com/data/dJYaD0al/versions/ksuir4gC/kelvin-1.20.1-0.5.2.jar",
+      "size": 836931,
+      "sha1": "62099a5e5b02e394f6ef1a627fb32d6865a3887f",
+      "sha512": "be37482d3a2253b120339e07c551107fb32ea66f6708f5268457f20700e820d862ca10c802d4df44ab21792f6f284dd7c5ebbd4d88501eedef6396ae6ae8e0cd",
+      "license": "Apache-2.0",
+      "page": "https://modrinth.com/mod/kelvin-vs",
+      "source": "https://github.com/ValkyrienSkies/Kelvin",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of create-clockwork"
+    },
+    {
+      "slug": "kotlin-for-forge",
+      "title": "Kotlin for Forge",
+      "version": "4.13.0",
+      "date": "2026-12-10",
+      "filename": "kotlinforforge-4.13.0-all.jar",
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/mgARHmaN/kotlinforforge-4.13.0-all.jar",
+      "size": 8131545,
+      "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+      "sha512": "1a49bac34deb37bb21f8238deb121ab0bcd3dd03c4232da7fb49d7f9e14823c622f70c782d32069b85528371c534ae81dbdc17be5a578a8fcc635709e1792f90",
+      "license": "LGPL-2.1-only",
+      "page": "https://modrinth.com/mod/kotlin-for-forge",
+      "source": "https://github.com/thedarkcolour/KotlinForForge",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of valkyrien-skies"
+    },
+    {
+      "slug": "mezzconfig",
+      "title": "MezzConfig",
+      "version": "0.7.6",
+      "date": "2026-12-20",
+      "filename": "mezz_config-1.20.1-forge-0.7.6.jar",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/Jwr2EwNV/mezz_config-1.20.1-forge-0.7.6.jar",
+      "size": 386918,
+      "sha1": "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783",
+      "sha512": "332d2fc549a7a67bfa7a358f755e815fe9e4e7bfa52c905ba3f174c2a1f551d7854ce4222f0f47e7c1cf373915b859f6a78bf9e7c5295b1cbba458230db03769",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/mezzconfig",
+      "source": "https://github.com/mezz/MezzConfig",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": "dep of jei"
+    },
+    {
+      "slug": "oculus",
+      "title": "Oculus",
+      "version": "1.20.1-1.8.0",
+      "date": "2024-12-24",
+      "filename": "oculus-mc1.20.1-1.8.0.jar",
+      "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+      "size": 2851119,
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+      "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+      "license": "LGPL-3.0-only",
+      "page": "https://modrinth.com/mod/oculus",
+      "source": "https://github.com/Asek3/Oculus",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "rpl",
+      "title": "Ritchie's Projectile Library",
+      "version": "2.1.1",
+      "date": "2025-12-08",
+      "filename": "ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/B3pb093D/versions/PdGBsNte/ritchiesprojectilelib-2.1.1%2Bmc.1.20.1-forge.jar",
+      "size": 78625,
+      "sha1": "3e13ad86b2cc4107b8a18eec1d980ed19cdc37aa",
+      "sha512": "454e1808261940dc135ed8af4f0fa44296ec502b985104e42178146adc539a29cd7c56369c075f78d60da4f9465229aceaafa8f5724a008205aa65b5a81e4419",
+      "license": "MIT",
+      "page": "https://modrinth.com/mod/rpl",
+      "source": "https://github.com/Wagers-of-Industrial-Warfare/RitchiesProjectileLib",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of create-big-cannons"
+    },
+    {
+      "slug": "snassets-library-particles",
+      "title": "SnAssets Library - Particles",
+      "version": "snassets-particles-1.0.1",
+      "date": "2026-08-08",
+      "filename": "snassets_particles-1.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/3w6lq0GG/versions/LyEE9aSZ/snassets_particles-1.0.1.jar",
+      "size": 575663,
+      "sha1": "39d5fedd9a921e71b1e1654065a080eece50a7ab",
+      "sha512": "4b08a19da683e89a8cbd103c68856a38f3385d0dc1c40dbfc703f50c6715f3957f81e49bf65028fd547a5eba8f24aec7b59ee1b9b0f6c197efef1b614051c617",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/snassets-library-particles",
+      "source": null,
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of civilian-aviation"
+    },
+    {
+      "slug": "sophisticated-backpacks",
+      "title": "Sophisticated Backpacks",
+      "version": "1.20.1-3.26.27.2293",
+      "date": "2026-12-11",
+      "filename": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/WVSWWqHW/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+      "size": 1350084,
+      "sha1": "2cb4af9d24eea23fbf4844ecac915a5633b020ac",
+      "sha512": "36f0ac4b20237f1e2fb5c5559f1cb2a528a45dc6e9e0a4ee8623ce1f435682083caff88cfdd223c11f2239c186a505f8d6b4ac7f35642aa48704f990a5a1abc8",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/sophisticated-backpacks",
+      "source": "https://github.com/P3pp3rF1y/SophisticatedBackpacks",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "sophisticated-core",
+      "title": "Sophisticated Core",
+      "version": "1.20.1-1.5.52.2559",
+      "date": "2026-12-27",
+      "filename": "sophisticatedcore-1.20.1-1.5.52.2559.jar",
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/B71JmDIf/sophisticatedcore-1.20.1-1.5.52.2559.jar",
+      "size": 1819318,
+      "sha1": "8afe848bfa7a0e1e4f224a3251f1664653e8fa73",
+      "sha512": "612d95deb37fca6a40fac06176382c5d9eb6f6780694248851d81f0d2a08234b1b2f6bb38242aafc77c3d5af8d6d8f8dbbb88d41c29615f7c2eea49f1ccb911d",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/sophisticated-core",
+      "source": "https://github.com/P3pp3rF1y/SophisticatedCore",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of sophisticated-backpacks"
+    },
+    {
+      "slug": "sound-physics-remastered",
+      "title": "Sound Physics Remastered",
+      "version": "forge-1.20.1-1.5.1",
+      "date": "2025-09-25",
+      "filename": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "size": 206984,
+      "sha1": "944b4673bcab118f411d050b2cd6b693262bb664",
+      "sha512": "5509a7b51ec1d57aae2af0a0200bda474539fcfe28303f3ff0158ba95b8e7a88ae023d8a9bd97d4626a6a8ce809506e19cdcb05b76e8be5bf8a0450c5d6a46b1",
+      "license": "GPL-3.0-only",
+      "page": "https://modrinth.com/mod/sound-physics-remastered",
+      "source": "https://github.com/henkelmax/sound-physics-remastered",
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "timeless-and-classics-zero",
+      "title": "[TaCZ] Timeless and Classics Zero",
+      "version": "1.2.0-hotfix2",
+      "date": "2026-12-07",
+      "filename": "tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+      "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/AZ6eoM0j/tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+      "size": 68743903,
+      "sha1": "8a92d49ebb38c53eb463a1662997e33e886c7d01",
+      "sha512": "1b44bcf7a6ffd6d2b4b48c2933ae0c290c5c6f127a7b92d6496f934daf1681cfd4d96b050b7632aa07a283e3aa10dc5f70b0e0f35e1f830f511b9a4643a9d81f",
+      "license": "GPL-3.0-only",
+      "page": "https://modrinth.com/mod/timeless-and-classics-zero",
+      "source": "https://github.com/MCModderAnchor/TACZ",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    },
+    {
+      "slug": "valkyrien-skies",
+      "title": "Valkyrien Skies",
+      "version": "1.20.1-forge-2.4.11",
+      "date": "2026-04-10",
+      "filename": "valkyrienskies-120-2.4.11.jar",
+      "url": "https://cdn.modrinth.com/data/V5ujR2yw/versions/pOkdwuUh/valkyrienskies-120-2.4.11.jar",
+      "size": 27752937,
+      "sha1": "bd3478fcd43d4168950dfa7e77188d7bb12fd43e",
+      "sha512": "6a0d959ed4bf76f08dcad0e6a360bda842d85386a05f510069eafbcc6b46b4216cdcfd9e377f82e4266b0f07e6b74118d8382af0bafcbdd65712f8a92f16e146",
+      "license": "LGPL-3.0-only",
+      "page": "https://modrinth.com/mod/valkyrien-skies",
+      "source": "https://github.com/ValkyrienSkies/Valkyrien-Skies-2",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": "dep of create-clockwork"
+    },
+    {
+      "slug": "waystones",
+      "title": "Waystones",
+      "version": "14.1.21+forge-1.20.1",
+      "date": "2026-09-08",
+      "filename": "waystones-forge-1.20.1-14.1.21.jar",
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+      "size": 536782,
+      "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
+      "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "page": "https://modrinth.com/mod/waystones",
+      "source": "https://github.com/TwelveIterations/Waystones",
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "dependency": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Local caches / test artifacts
+.cache/
+*.part
+*.log
+server/world/
+server/logs/
+server/crash-reports/
+server/libraries/
+server/mods/
+server/config/
+server/eula.txt
+server/*.jar
+server/*.bat
+server/user_jvm_args.txt
+
+# OS / editors
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
