@@ -18,7 +18,7 @@
   - шейдерпак **Complementary Reimagined r5.5.1**
 - **Аудитория:** владелец и его друзья на Windows + TLauncher. Друзья должны скачать релизный ZIP, запустить `install.bat` и играть.
 - **Jar-моды в репозитории не хранятся** (лицензии авторов). `install-client.ps1` / `install-server.ps1` качают их с официального CDN Modrinth по URL из `manifest/pack.json` и сверяют SHA1. TLauncher.exe тоже не хранится.
-- **Что внутри:** Create 6.0.8 + 10 аддонов; TaCZ 1.2.0-hotfix2; Immersive Aircraft + Civilian Aviation; Valkyrien Skies 2 + Clockwork + Eureka; QoL/оптимизация; Oculus + шейдеры; e4mc (опционально).
+- **Что внутри:** Create 6.0.8 + 10 аддонов; TaCZ 1.2.0-hotfix2; Immersive Aircraft + Civilian Aviation; Valkyrien Skies 2 + Clockwork + Eureka; QoL/оптимизация; Oculus + шейдеры; e4mc (проверен — выдаёт адрес).
 
 ---
 
@@ -125,7 +125,8 @@ gh release create vX.Y.Z \
 
 - Имена ассетов: `CreateGunsSkies-<version>-client.zip`, `...-server.zip`, `CreateGunsSkies-<version>.mrpack`.
 - В release notes скопируй SHA256 из вывода `build_release.py`.
-- Для версии **1.0.0** релиз уже создан: https://github.com/avgustenko/create-guns-skies/releases/tag/v1.0.0 (ассеты: client 81088 байт, server 82639 байт, mrpack 61458 байт). Не перезаписывай их без причины.
+- Для версии **1.0.0** релиз уже создан: https://github.com/avgustenko/create-guns-skies/releases/tag/v1.0.0. Актуальные SHA256 и размеры ассетов — в release notes и в выводе `tools/build_release.py`.
+- Если менялись только документация/README внутри client/server ZIP, допустимо перезалить ассеты того же тега (`gh release upload v1.0.0 dist/... --clobber`) и обновить release notes с новыми SHA256. Состав модов в рамках уже выпущенного тега не меняй — для этого новый тег `vX.Y.Z`.
 
 ---
 
@@ -203,7 +204,8 @@ Stop-Process -Id $p.Id -Force
 2. Запустить `%APPDATA%\.minecraft\TLauncher.exe`, версия должна быть **Forge 1.20.1**, нажать «Войти в игру».
 3. Ждать 45–70 с. В главном меню — **«52 модов загружено»** (38 + встроенные библиотеки + `tl_skin_cape` + Forge/Minecraft), в логе — `Using shaderpack: ComplementaryReimagined_r5.5.1.zip` и `Sound engine started`.
 4. Проверить мир/сервер: в логе сервера `joined the game`, в игре работает чат и выдача предметов.
-5. Закрыть Minecraft и тестовый сервер после проверки; тестовые миры удалить из `%APPDATA%\.minecraft\saves` (у пользователя не должно остаться чужих тестовых миров).
+5. **LAN / e4mc (если проверяешь сеть):** в мире нажать `Esc → Открыть для сети → Открыть мир для сети`. В `latest.log` должны появиться `Started serving on <port>` и (через 3–10 с) `control channel open`, `Domain assigned: <...>.e4mc.link`, в чате — `Local game hosted on domain [...]`. Порт слушается на `0.0.0.0:<port>`; сеть Windows — `Private`; входящие правила для `java.exe`/`javaw.exe` (TCP/UDP, любой порт, Private) включены. Для проверки с этой же машины подключайся к `127.0.0.1:<port>` (поле адреса предварительно очистить). После проверки выйти из мира / `/e4mc stop`.
+6. Закрыть Minecraft и тестовый сервер после проверки; тестовые миры удалить из `%APPDATA%\.minecraft\saves` (у пользователя не должно остаться чужих тестовых миров). **Никогда не закрывай мир/игру пользователя, если он сам в это время играет — проверяй по процессам и логам, не трогай его сессию.**
 
 > Не запускай два TLauncher одновременно (две Java-окна с одной геометрией) — это приводит к путанице и гонкам за `fml.toml`. Перед запуском убей лишние процессы TLauncher.
 
@@ -212,7 +214,8 @@ Stop-Process -Id $p.Id -Force
 ## 8. Известные особенности и ожидаемые предупреждения (НЕ «чинить» вслепую)
 
 - **TaCZ 3D-текстуры на тестовом ПК.** На машине владельца (AMD Radeon iGPU, Windows 11) часть 3D-модели оружия (приклад/рукоятка) рисуется цветной UV-отладкой. Воспроизводится даже на «чистом» Forge только с TaCZ (1.2.0-hotfix2 и 1.1.8-hotfix2), не зависит от Embeddium/Oculus/ModernFix/шейдеров/mipmap/ленивой загрузки. HUD, иконка, патроны, выдача и логика при этом работают. Вероятно, локальный драйвер/OpenGL. **Не удаляй TaCZ** из-за этого и не откатывай на 1.1.8 «для исправления» — не помогает. В README это описано честно.
-- **e4mc** включён, но на тестовой сети не получил домен: в логе только `broker req/resp` и `using relay eu/de`, без `control channel open` и без адреса в чате. **Не утверждай, что e4mc проверен/работает.** Основной проверенный способ игры — выделенный сервер + Radmin VPN / ZeroTier / проброс TCP 25565.
+- **e4mc (проверен 27.12.2026).** При реальном открытии мира для сети e4mc за ~3 секунды получил домен: `Started serving on 7777` → `control channel open` → `Domain assigned: unturned-dipped.eu.e4mc.link` → сообщение в чате `Local game hosted on domain [...]`. Ранее был единичный случай, когда e4mc завис на `using relay eu/de` без домена; если так повторится, подождать 20–30 с, выполнить `/e4mc restart` или использовать выделенный сервер. **Не утверждай, что проверено подключение второго игрока с другого ПК через e4mc** — наблюдались только выдача адреса, открытый порт и поднятый туннель. Адрес и порт одноразовые: меняются при каждом новом открытии мира.
+- **Локальная сеть (Open to LAN).** На машине владельца сеть Windows — `Private`, IP `192.168.0.4/24`; в брандмауэре есть входящие allow-правила для `javaw.exe` и `java.exe` из `runtime\java-runtime-gamma` (TCP и UDP, LocalPort Any, профиль Private). При тесте мир открывался на порту `7777`. Если сеть станет `Public` или правила удалят — LAN может перестать работать; проверяй `Get-NetConnectionProfile` и `Get-NetFirewallRule`.
 - **Шейдеры:** Oculus 1.8.0 + Complementary r5.5.1 работают (`Using shaderpack`). r5.10.x даёт `Unknown variable: BIOME_ICE_CAVES` / `endFlashIntensity` — не обновляй шейдер.
 - **TLauncher:** при первом запуске показывает окно «Установи свой скин!» → OK; после установки Forge (~700 МБ) кнопка «Установить» становится «Войти в игру». Иногда первый запуск Forge падает с `FmlConfig ... NullPointerException` из-за `fml.toml` — помогает повторный запуск или удаление `config/fml.toml`.
 - **Сеть/порт:** сервер слушает `25565`; при тесте с этой машины заходить на `127.0.0.1` (поле адреса в игре нужно предварительно очистить: Ctrl+A → Backspace, иначе текст дописывается к старому). Для друзей — IP хоста в Radmin VPN / внешний IP.
@@ -228,6 +231,7 @@ Stop-Process -Id $p.Id -Force
 - [ ] `scripts/*.ps1` — UTF-8 с BOM; `.bat` и `server.properties` — ASCII.
 - [ ] Установщик клиента проверен в чистой папке (38 jar / 57 config / шейдер).
 - [ ] Установщик сервера проверен в чистой папке; сервер стартует до `Done` (если менялись серверные моды/Forge).
+- [ ] Если менялись сетевые инструкции/моды: проверено, что Open to LAN открывает порт (`Started serving on`), e4mc выдаёт домен (`Domain assigned`), сеть Windows `Private`, правила брандмауэра для Java (TCP/UDP, Private) на месте. Не закрывай и не перезапускай игру, если в ней играет владелец.
 - [ ] В `git status` нет jar-файлов, токенов, логов, `__pycache__`, тестовых папок.
 - [ ] Коммит и `git push` сделаны; репозиторий остаётся **публичным**.
 - [ ] Если менялись ассеты — создан новый релиз `vX.Y.Z` с тремя ассетами и SHA256 в notes (или обновлён текущий, если владелец явно просит).

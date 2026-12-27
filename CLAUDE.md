@@ -9,4 +9,4 @@
 - Не добавлять: OptiFine, Radium, ModernFix, Create Confectionery, CBC Advanced Technologies; не менять шейдер на r5.10.x; не обновлять Minecraft/Forge без пересборки всего.
 - `scripts/*.ps1` — только UTF-8 **с BOM** (Windows PowerShell 5.1). `.bat` и `server/server.properties` — ASCII.
 - Репозиторий **публичный** (`avgustenko/create-guns-skies`), ветка `main`, без force-push. Новые версии — новый релиз `vX.Y.Z` с тремя ассетами.
-- Не выдумывать результаты тестов; чек-лист проверки — в `AGENTS.md`, раздел 9. Известные особенности (e4mc не выдал адрес на тестовой сети; UV-отладка части 3D-текстур TaCZ на тестовом AMD iGPU) описаны в `AGENTS.md`, раздел 8.
+- Не выдумывать результаты тестов; чек-лист проверки — в `AGENTS.md`, раздел 9. Известные особенности (e4mc и Open to LAN проверены 27.12.2026: порт 7777, домен `*.e4mc.link`; UV-отладка части 3D-текстур TaCZ на тестовом AMD iGPU) описаны в `AGENTS.md`, раздел 8. Не закрывай игру, если в ней играет владелец.

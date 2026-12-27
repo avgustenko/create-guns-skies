@@ -10,4 +10,4 @@
 - Запрещено добавлять OptiFine, Radium, ModernFix, Create Confectionery, Create Big Cannons Advanced Technologies; нельзя менять шейдер на r5.10.x и обновлять Minecraft/Forge без полной пересборки и тестов.
 - `scripts/*.ps1` должны сохранять **UTF-8 BOM** (PowerShell 5.1); `.bat` и `server/server.properties` — ASCII.
 - Репозиторий публичный (`avgustenko/create-guns-skies`), ветка `main`, без force-push. Новые версии — новый релиз `vX.Y.Z` с ассетами `CreateGunsSkies-<ver>-client.zip`, `...-server.zip`, `CreateGunsSkies-<ver>.mrpack`.
-- Не утверждай, что e4mc или 3D-текстуры TaCZ «полностью работают»: см. раздел «Известные особенности» в `AGENTS.md`.
+- LAN и e4mc проверены 27.12.2026: Open to LAN открыл порт 7777, e4mc выдал домен `unturned-dipped.eu.e4mc.link`; сеть Windows Private, входящие правила firewall для Java 17 (TCP/UDP) есть. Подключение второго ПК физически не проверялось. 3D-текстуры TaCZ на тестовом AMD iGPU имеют UV-отладку — см. раздел «Известные особенности» в `AGENTS.md`.
