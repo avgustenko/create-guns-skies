@@ -13,6 +13,10 @@ server/*.jar
 server/*.bat
 server/user_jvm_args.txt
 
+# Python
+__pycache__/
+*.pyc
+
 # OS / editors
 Thumbs.db
 desktop.ini
